@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Penn State Spring + Summer 2027 Plan and Cost</title>
+<style>
+  :root{--navy:#1e407c;--ink:#1b1f2a;--mut:#5b6475;--line:#e3e7ef;--bg:#f5f7fb;--ok:#1f8a4c;--bad:#c0392b;--warn:#c77d00}
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%;font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+  .slide{position:absolute;inset:0 0 56px 0;padding:32px 50px;overflow:auto;opacity:0;pointer-events:none;transition:opacity .2s}
+  .slide.on{opacity:1;pointer-events:auto}
+  h1{font-size:31px;margin:0 0 6px;color:var(--navy)} h2{font-size:25px;margin:0 0 4px;color:var(--navy)}
+  .sub{color:var(--mut);margin:0 0 14px;font-size:15px}
+  .grid{display:grid;gap:14px}.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}
+  .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px}
+  .card h3{margin:0 0 6px;font-size:16px} .card p,.card li{font-size:14px;line-height:1.5;margin:4px 0} ul{padding-left:18px;margin:6px 0}
+  .tag{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:99px;vertical-align:middle}
+  .t-ok{background:#e3f5ea;color:var(--ok)}.t-bad{background:#fdeaea;color:var(--bad)}.t-warn{background:#fff3dc;color:var(--warn)}.t-info{background:#e6eefb;color:var(--navy)}
+  table{border-collapse:collapse;width:100%;font-size:13.5px;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  th,td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top} th{background:#eef2fa;color:var(--navy);font-size:12px;text-transform:uppercase;letter-spacing:.4px} tr:last-child td{border-bottom:0}
+  td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .callout{border-left:4px solid var(--navy);background:#eaf0fb;padding:11px 15px;border-radius:8px;font-size:14.5px;line-height:1.55;margin:12px 0}
+  .callout.amber{border-color:var(--warn);background:#fff6e5}
+  .big{font-size:16.5px;line-height:1.6;max-width:940px}
+  .pill{display:inline-block;background:#eef2fa;border-radius:6px;padding:1px 7px;margin:2px 3px 2px 0;font-size:12.5px}
+  .bar{height:14px;border-radius:7px;background:#dbe5f6;position:relative;min-width:60px}.bar i{display:block;height:100%;border-radius:7px;background:var(--navy)}
+  .best td{background:#f0faf3}
+  /* timetable */
+  .tt{position:relative;display:grid;grid-template-columns:40px repeat(5,1fr);background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .tt .hd{padding:5px;text-align:center;font-weight:700;font-size:12px;color:var(--navy);background:#eef2fa;border-bottom:1px solid var(--line)}
+  .tt .col{position:relative;height:420px;border-left:1px solid var(--line)} .tt .hrs{position:relative;height:420px}
+  .tt .hrs span{position:absolute;right:4px;font-size:10px;color:var(--mut);transform:translateY(-6px)}
+  .tt .ln{position:absolute;left:0;right:0;border-top:1px solid #f0f2f7}
+  .blk{position:absolute;left:3px;right:3px;border-radius:6px;padding:3px 5px;font-size:10.5px;line-height:1.25;overflow:hidden;color:#fff}
+  .blk.w{background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.3) 0 6px,transparent 6px 12px);outline:2px dashed #c77d00;outline-offset:-2px}
+  .calc label{display:block;font-size:13px;color:var(--mut);margin:9px 0 2px}.calc input[type=range]{width:100%}.calc .val{font-weight:700;color:var(--navy)}
+  .kpi{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:6px}.kpi div{background:#f1f5fc;border-radius:10px;padding:9px 12px}.kpi b{display:block;font-size:20px;color:var(--navy)}.kpi span{font-size:12px;color:var(--mut)}
+  #nav{position:fixed;left:0;right:0;bottom:0;height:56px;background:#fff;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 20px}
+  #nav button{border:0;background:var(--navy);color:#fff;border-radius:99px;padding:8px 18px;font-size:14px;cursor:pointer}#nav button:disabled{opacity:.35}
+  #ttl{font-size:12.5px;color:var(--mut)}
+  @media(max-width:900px){.slide{padding:18px 14px}.g2,.g3{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<!-- 1 -->
+<section class="slide" data-t="Bottom line">
+  <h1>Spring + Summer 2027: classes, cost, and ways to finish early</h1>
+  <p class="sub">Out-of-state resident · no financial aid · Econ B.S. with a Smeal / Business-minor decision pending · today's (2026–27) rates · every number is an estimate</p>
+  <div class="big">
+    <p><b>Spring 2027 is set: 16 enrolled credits, $22,287 tuition.</b> You're enrolled in CAS 138T, ECON 104, ENGR 200N, PHIL 107 and online ACCTG 211. In-person ACCTG 211-001 is waitlisted. IB 303 was refused.</p>
+    <p><b>One semester saved is worth about $32,500</b> (upper-division tuition $24,808 plus $7,673 housing and food). Two semesters are worth about $65,000.</p>
+    <p><b>Cheapest way to save one semester: 18 credits a semester, no summer.</b> It adds $0 tuition because 12–19 credits cost the same. The price is a very heavy load.</p>
+    <p><b>Best balance: about 6 World Campus summer credits ($3,864) plus about 17 a semester.</b> It saves a semester for roughly $28,600 net and keeps your GPA realistic.</p>
+    <p><b>Two semesters:</b> 12 World Campus credits in each of summers 2027 and 2028 cost about $16,300 and save about $48,700 net.</p>
+  </div>
+</section>
+
+<!-- 2 -->
+<section class="slide" data-t="Spring 2027 schedule">
+  <h2>Spring 2027: what you're in</h2>
+  <p class="sub">Dashed = waitlisted. Verified in LionPATH on Dec 6, 2026.</p>
+  <div class="grid g2" style="align-items:start">
+    <div id="tt"></div>
+    <div>
+      <table>
+        <tr><th>Course</th><th>When</th><th class="n">Cr</th><th>Status</th></tr>
+        <tr><td>CAS 138T-001 (honors)</td><td>MWF 9:05–9:55</td><td class="n">3</td><td><span class="tag t-ok">Enrolled</span></td></tr>
+        <tr><td>ECON 104-014</td><td>MWF 1:25–2:15</td><td class="n">3</td><td><span class="tag t-ok">Enrolled</span></td></tr>
+        <tr><td>PHIL 107-002 (GH)</td><td>TR 10:35–11:50</td><td class="n">3</td><td><span class="tag t-ok">Enrolled</span></td></tr>
+        <tr><td>ENGR 200N-001 Gen AI for All</td><td>TR 12:05–1:20</td><td class="n">3</td><td><span class="tag t-ok">Enrolled</span></td></tr>
+        <tr><td>ACCTG 211-005 (online) + Fri lab 11:15</td><td>Online + Zoom</td><td class="n">4</td><td><span class="tag t-ok">Enrolled</span></td></tr>
+        <tr><td>ACCTG 211-001 + Fri lab 12:20</td><td>TR 9:05–10:20</td><td class="n">(4)</td><td><span class="tag t-warn">Waitlist #5</span></td></tr>
+        <tr><td>IB 303-003</td><td>MWF 3:35–4:25</td><td class="n">–</td><td><span class="tag t-bad">Refused</span> (5th-semester standing)</td></tr>
+      </table>
+      <p style="font-size:13px;color:var(--mut)">CAS 138T was admitted conditionally: CAS 137H must be completed first. BA 302 and BA 304 are only in your shopping cart.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 3 -->
+<section class="slide" data-t="Spring cost and rules">
+  <h2>Spring 2027: cost and the rules that matter</h2>
+  <div class="grid g2" style="align-items:start">
+    <div class="card"><h3>What Spring costs (out-of-state, lower division)</h3>
+      <table>
+        <tr><td>Tuition, flat for 12–19 credits</td><td class="n"><b>$22,287</b></td></tr>
+        <tr><td>Your 16 enrolled credits, average</td><td class="n">$1,393 / credit</td></tr>
+        <tr><td>On-campus housing + food (COA estimate)</td><td class="n">$7,673</td></tr>
+        <tr><td>Books, transport, misc. (COA estimate)</td><td class="n">$3,262</td></tr>
+        <tr><td><b>Spring total (estimate)</b></td><td class="n"><b>$33,222</b></td></tr>
+      </table>
+      <p style="font-size:13px;color:var(--mut)">Fees and the surcharge below are not included. COA figures are Penn State's budget estimates, not bills.</p></div>
+    <div class="card"><h3>Rules to watch</h3>
+      <ul>
+        <li><b>The 19-credit line:</b> each credit above 19 is billed at the regular per-credit rate (about $1,857 each). If a seat opens in ACCTG 211-001 while you still hold 005, you'd have 20 credits. Drop 005 when 001 is confirmed.</li>
+        <li><b>Waitlisted credits</b> trigger the surcharge warning but don't bill until you're enrolled.</li>
+        <li><b>Smeal Second-Year Entry:</b> info session first, application Apr 10–30, 2027, cumulative GPA 3.10 or higher, decisions in June.</li>
+        <li><b>Paterno Fellows:</b> needs 4 honors courses in year 1 (CAS 137H, 138T and two more) or 21 by the end of year 2, at least one Liberal Arts major, and no two consecutive terms under 3.40.</li>
+        <li><b>BA 304 and BA 303 conflict</b> with Smeal's MGMT 301 and MKTG 301. Don't take them before the June decision.</li>
+      </ul></div>
+  </div>
+</section>
+
+<!-- 4 -->
+<section class="slide" data-t="Summer menu">
+  <h2>Summer 2027 on World Campus: what's offered</h2>
+  <p class="sub">Sections that exist in LionPATH. Seats not checked. Confirm each course against your DARS audit.</p>
+  <div class="grid g2" style="align-items:start">
+    <div class="card"><h3><span class="tag t-ok">SAFE ON EITHER PATH</span></h3>
+      <ul>
+        <li><b>ENGL 202D</b> Business Writing: 12 sections. The minor recommends it and Smeal's plan lists it.</li>
+        <li><b>STAT 200</b> (4 cr, GQ): 9 sections. Required for Smeal entry.</li>
+        <li><b>ECON 106</b> (GQ): 1 section. Required for Econ. Ask whether Smeal accepts it for its stats requirement.</li>
+        <li><b>CMPSC 101</b> (GQ): 1 section, waitlist. Econ requires CMPSC 101 or 203.</li>
+        <li><b>ECON 302 / 304 / 306</b>: 2 sections each. Major courses, heavy for a summer.</li>
+        <li><b>PHIL 119</b> (GH): 2 sections. Required in the minor.</li>
+      </ul></div>
+    <div class="card"><h3><span class="tag t-warn">WAIT FOR JUNE</span></h3>
+      <ul>
+        <li><b>MGMT 301, FIN 301, SCM 301:</b> Smeal's required courses. I couldn't confirm whether World Campus sections count for Smeal's Penn State-only rule.</li>
+        <li><b>BA 243</b> (3 sections): a minor elective.</li>
+        <li><b>IB 303</b> (2 sections): the same fifth-semester prerequisite applies.</li>
+      </ul></div>
+  </div>
+  <div class="card" style="margin-top:12px"><h3>GenEd menu</h3>
+    <p><b>GHW:</b> <span class="pill">KINES 81 / 82 / 84</span><span class="pill">NUTR 100</span><span class="pill">NUTR 251</span><span class="pill">HPA 58</span><span class="pill">BBH 101</span><span class="pill">FDSC 105</span>
+       &nbsp;<b>GN:</b> <span class="pill">BIOL 11</span><span class="pill">BIOL 110</span><span class="pill">CHEM 5</span><span class="pill">GEOSC 40</span><span class="pill">METEO 3</span><span class="pill">EGEE 101 / 102</span><span class="pill">+ about 20 more</span></p>
+    <p><b>GA:</b> <span class="pill">MUSIC 4</span><span class="pill">MUSIC 7</span><span class="pill">ARTH 112</span><span class="pill">THEA 105 / 112</span><span class="pill">ENGL 50</span>
+       &nbsp;<b>GH:</b> <span class="pill">PHIL 10 / 14 / 103 / 105 / 119</span><span class="pill">HIST 20 / 21</span><span class="pill">RLST 1</span><span class="pill">CMLIT 10</span></p>
+    <p><b>GS:</b> probably already covered by A-I 100, ECON 102 and ECON 104.</p>
+  </div>
+</section>
+
+<!-- 5 -->
+<section class="slide" data-t="Cost comparison">
+  <h2>What a credit costs (out-of-state, no aid)</h2>
+  <p class="sub">Flat tuition for 12–19 credits means credits 13–19 in a regular semester are free at the margin.</p>
+  <div class="grid g2" style="align-items:start">
+    <table>
+      <tr><th>Where / when</th><th class="n">Cost</th></tr>
+      <tr><td><b>World Campus summer</b>, 11 credits or fewer, under 60 earned</td><td class="n"><b>$644 / credit</b></td></tr>
+      <tr><td>World Campus, 12–19 credits (under 60 earned)</td><td class="n">$7,833 flat</td></tr>
+      <tr><td>World Campus at 60+ earned credits</td><td class="n">$692 / credit · $8,455 flat</td></tr>
+      <tr><td>UP in-person summer, lower division (2026 rate)</td><td class="n">$1,786 / credit</td></tr>
+      <tr><td>UP in-person summer, upper division (Economics)</td><td class="n">$1,988 / credit</td></tr>
+      <tr><td>UP fall/spring, lower division, flat 12–19</td><td class="n">$22,287 / semester</td></tr>
+      <tr><td>UP fall/spring, upper division (Economics), flat 12–19</td><td class="n">$24,808 / semester</td></tr>
+      <tr><td>Above 19 credits (regular semester)</td><td class="n">+$1,857 / credit</td></tr>
+    </table>
+    <div>
+      <table>
+        <tr><th>Regular-semester load (lower div.)</th><th class="n">Avg $ / credit</th></tr>
+        <tr><td>12 credits</td><td class="n">$1,857</td></tr>
+        <tr><td>15 credits</td><td class="n">$1,486</td></tr>
+        <tr><td>18 credits</td><td class="n">$1,238</td></tr>
+        <tr><td>19 credits</td><td class="n">$1,173</td></tr>
+        <tr><td><b>Credits 13–19, marginal</b></td><td class="n"><b>$0</b></td></tr>
+      </table>
+      <div class="callout" style="margin-top:12px">For an out-of-state student, World Campus ($644) is $1,142 per credit cheaper than UP in-person summer and far cheaper than the 15-credit regular average ($1,486). It is still more than the $0 marginal cost of extra credits inside a regular semester.</div>
+    </div>
+  </div>
+  <div class="callout amber">Rates assume 2026–27 prices. Penn State raises tuition most years, so savings will be somewhat larger by 2029. Course materials and fees are extra. The housing/food figure ($4,503 + $3,170) is Penn State's cost-of-attendance estimate for on-campus living.</div>
+</section>
+
+<!-- 6 -->
+<section class="slide" data-t="Save 1 or 2 semesters">
+  <h2>Options to save one or two semesters</h2>
+  <p class="sub">Starting point: about 30.5 credits after spring, 89.5 left to 120, baseline of 15 credits a semester for 6 more semesters. Today's dollars, no aid.</p>
+  <table>
+    <tr><th>Plan</th><th class="n">Summer credits</th><th class="n">Semesters left</th><th class="n">Avg load</th><th class="n">Tuition + summer</th><th class="n">With housing / food</th><th class="n">Saves vs. baseline</th><th>Risk</th></tr>
+    <tr><td><b>Baseline</b> · finish May 2030</td><td class="n">0</td><td class="n">6</td><td class="n">15</td><td class="n">$143,806</td><td class="n">$189,844</td><td class="n">–</td><td>Low</td></tr>
+    <tr class="best"><td><b>1A</b> · Dec 2029, no summer</td><td class="n">0</td><td class="n">5</td><td class="n">18</td><td class="n">$118,998</td><td class="n">$157,363</td><td class="n"><b>$32,481</b></td><td><span class="tag t-bad">Heavy load</span></td></tr>
+    <tr class="best"><td><b>1B</b> · Dec 2029, 1 light summer</td><td class="n">6 (2027)</td><td class="n">5</td><td class="n">16.7</td><td class="n">$122,862</td><td class="n">$161,227</td><td class="n"><b>$28,617</b></td><td><span class="tag t-warn">Moderate</span></td></tr>
+    <tr><td><b>1C</b> · Dec 2029, 1 full summer</td><td class="n">12 (2027)</td><td class="n">5</td><td class="n">15.5</td><td class="n">$126,831</td><td class="n">$165,196</td><td class="n">$24,648</td><td><span class="tag t-ok">Low load</span></td></tr>
+    <tr class="best"><td><b>2A</b> · May 2029 (3 years), 2 summers</td><td class="n">12 + 12</td><td class="n">4</td><td class="n">16.4</td><td class="n">$110,478</td><td class="n">$141,170</td><td class="n"><b>$48,674</b></td><td><span class="tag t-warn">Heavy summers</span></td></tr>
+    <tr><td><b>2B</b> · May 2029, 1 summer, stretch</td><td class="n">18 (2027)</td><td class="n">4</td><td class="n">17.9</td><td class="n">$104,544</td><td class="n">$135,236</td><td class="n">$54,608</td><td><span class="tag t-bad">Extreme</span></td></tr>
+  </table>
+  <div class="grid g3" style="margin-top:14px">
+    <div class="card"><h3>Why 1B is my pick for one semester</h3><p>It costs $3,864 and still nets about $28,600. It keeps the load near 17, so a GPA above 3.10 (Smeal) and 3.40 (Paterno) stays realistic.</p></div>
+    <div class="card"><h3>Why 2A is the two-semester plan</h3><p>Two 12-credit World Campus summers cost about $16,300 and net about $48,700. 2B saves more on paper but needs 18 credits in summer and 18 each term.</p></div>
+    <div class="card"><h3>How the numbers work</h3><p>12–19 summer credits cost the same, so 12 and 18 are both $7,833. Summer 2028 uses the 60-credit rate ($692 / $8,455). Tuition switches to the upper-division rate once you pass about 60 credits.</p></div>
+  </div>
+  <div class="callout amber">A 3-year finish means 24 World Campus credits plus 16+ credits a term while managing the Smeal application and honors work. Housing is counted only for fall/spring terms. Summers assume you aren't paying for campus housing.</div>
+</section>
+
+<!-- 7 -->
+<section class="slide calc" data-t="Credit-load calculator">
+  <h2>Try your own plan</h2>
+  <p class="sub">Out-of-state, no aid. Baseline = 6 semesters at 15 credits ($189,844 with housing and food).</p>
+  <div class="grid g2" style="align-items:start">
+    <div class="card">
+      <label>Credits left after spring <span class="val" id="vRem">89.5</span></label><input type="range" id="rem" min="60" max="100" step="0.5" value="89.5">
+      <label>Summer 2027 World Campus credits <span class="val" id="vS1">6</span></label><input type="range" id="s1" min="0" max="19" value="6">
+      <label>Summer 2028 World Campus credits <span class="val" id="vS2">0</span></label><input type="range" id="s2" min="0" max="19" value="0">
+      <label>Max load per regular semester <span class="val" id="vL">17</span></label><input type="range" id="L" min="12" max="19" value="17">
+    </div>
+    <div class="card">
+      <div class="kpi">
+        <div><b id="kSem">–</b><span>regular semesters needed</span></div>
+        <div><b id="kAvg">–</b><span>avg credits / regular semester</span></div>
+        <div><b id="kTui">–</b><span>regular tuition</span></div>
+        <div><b id="kSum">–</b><span>summer World Campus cost</span></div>
+        <div><b id="kTot">–</b><span>total incl. housing / food</span></div>
+        <div><b id="kSave">–</b><span>saved vs. baseline</span></div>
+      </div>
+      <p style="font-size:12.5px;color:var(--mut)" id="note"></p>
+    </div>
+  </div>
+</section>
+
+<!-- 8 -->
+<section class="slide" data-t="Recommendation">
+  <h2>Recommendation and next steps</h2>
+  <div class="grid g3">
+    <div class="card" style="border:2px solid var(--ok)"><h3><span class="tag t-ok">ONE SEMESTER</span> Plan 1B</h3>
+      <p>Summer 2027: <b>ENGL 202D + one GenEd</b> (GHW or arts) on World Campus, about $3,864. Then about 17 credits a term.</p></div>
+    <div class="card"><h3><span class="tag t-info">TWO SEMESTERS</span> Plan 2A</h3>
+      <p>Summer 2027: 12–13 credits, for example <b>ENGL 202D, STAT 200, a GHW course and a GA course</b> ($7,833). Summer 2028: 12 more credits ($8,455). About 16.4 credits a term.</p></div>
+    <div class="card"><h3><span class="tag t-warn">FREE BUT HEAVY</span> Plan 1A</h3>
+      <p>No summer, 18 credits a term. $0 extra tuition, with the highest GPA risk.</p></div>
+  </div>
+  <div class="callout"><b>Decide after the June Smeal result:</b> if you're admitted, summer can include MGMT 301 and similar courses (check the World Campus rule first). If not, use the minor's courses (PHIL 119, BA 243) instead.</div>
+  <div class="callout amber"><b>Before registering:</b> (1) run your DARS and confirm the remaining GenEds and total credits, (2) confirm with an adviser that 18-credit semesters are allowed for you, (3) check the Summer 2027 enrollment date in LionPATH, (4) confirm how World Campus credits count toward residency, graduation and Smeal, (5) check for non-tuition fees. Figures are estimates from public Penn State rate pages and do not replace the Bursar's bill.</div>
+</section>
+
+<div id="nav"><button id="prev">← Back</button><span id="ttl"></span><button id="next">Next →</button></div>
+
+<script>
+const slides=[...document.querySelectorAll('.slide')]; let i=0; const ttl=document.getElementById('ttl'),prev=document.getElementById('prev'),next=document.getElementById('next');
+function go(k){i=Math.max(0,Math.min(slides.length-1,k));slides.forEach((s,j)=>s.classList.toggle('on',j===i));ttl.textContent=(i+1)+' / '+slides.length+' · '+slides[i].dataset.t;prev.disabled=i===0;next.disabled=i===slides.length-1;location.hash=i+1;}
+prev.onclick=()=>go(i-1);next.onclick=()=>go(i+1);addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(i+1);if(e.key==='ArrowLeft')go(i-1);});
+go((parseInt(location.hash.slice(1))||1)-1);
+
+/* timetable */
+const T=m=>{const [h,mm]=m.split(':').map(Number);return h*60+mm};
+const DAYS=['M','T','W','R','F'],DN=['Mon','Tue','Wed','Thu','Fri'],START=8*60,END=18*60,H=420;
+const items=[
+ {n:'CAS 138T',d:'MWF',s:'9:05',e:'9:55',c:'#1e407c'},
+ {n:'ECON 104',d:'MWF',s:'13:25',e:'14:15',c:'#2a7ab0'},
+ {n:'PHIL 107',d:'TR',s:'10:35',e:'11:50',c:'#8e5bb5'},
+ {n:'ENGR 200N',d:'TR',s:'12:05',e:'13:20',c:'#d9822b'},
+ {n:'ACCTG 211 lab (online sec.)',d:'F',s:'11:15',e:'12:05',c:'#2e8b57'},
+ {n:'ACCTG 211-001 (waitlist)',d:'TR',s:'9:05',e:'10:20',c:'#2e8b57',w:1},
+ {n:'lab 015L (waitlist)',d:'F',s:'12:20',e:'13:10',c:'#2e8b57',w:1}];
+(function(){const pct=m=>((m-START)/(END-START))*H;let h='<div class="tt"><div class="hd"></div>'+DN.map(d=>'<div class="hd">'+d+'</div>').join('');
+ h+='<div class="hrs">';for(let t=START;t<=END;t+=60)h+='<span style="top:'+pct(t)+'px">'+(t/60>12?t/60-12:t/60)+(t/60>=12?'p':'a')+'</span>';h+='</div>';
+ DAYS.forEach(dc=>{h+='<div class="col">';for(let t=START;t<END;t+=60)h+='<div class="ln" style="top:'+pct(t)+'px"></div>';
+  items.filter(c=>c.d.includes(dc)).forEach(c=>{h+='<div class="blk'+(c.w?' w':'')+'" style="top:'+pct(T(c.s))+'px;height:'+(pct(T(c.e))-pct(T(c.s)))+'px;background:'+c.c+'">'+c.n+'</div>';});h+='</div>';});
+ document.getElementById('tt').innerHTML=h+'</div>';})();
+
+/* calculator (out-of-state, no aid) */
+const $=id=>document.getElementById(id), money=n=>'$'+Math.round(n).toLocaleString('en-US');
+const LOW=22287, UP=24808, LIVE=7673;
+const wc=(cr,earned)=>cr<=0?0:(earned<60?(cr<=11?cr*644:7833):(cr<=11?cr*692:8455));
+function plan(rem,s1,s2,L){
+  const reg=Math.max(0,rem-s1-s2), n=Math.ceil(reg/L), avg=n?reg/n:0;
+  let c=30.5, summer=0, tuition=0;
+  summer+=wc(s1,c); c+=s1;
+  for(let k=0;k<n;k++){ tuition+=(c<60?LOW:UP); c+=avg; if(k===1&&s2){summer+=wc(s2,c); c+=s2;} }
+  if(n<2&&s2){summer+=wc(s2,c);}
+  return {n,avg,tuition,summer,total:tuition+summer+n*LIVE};
+}
+const base=plan(89.5,0,0,15);
+function calc(){
+  const rem=+$('rem').value,s1=+$('s1').value,s2=+$('s2').value,L=+$('L').value;
+  $('vRem').textContent=rem;$('vS1').textContent=s1;$('vS2').textContent=s2;$('vL').textContent=L;
+  const p=plan(rem,s1,s2,L), sv=base.total-p.total;
+  $('kSem').textContent=p.n;$('kAvg').textContent=p.avg.toFixed(1);$('kTui').textContent=money(p.tuition);$('kSum').textContent=money(p.summer);
+  $('kTot').textContent=money(p.total);$('kSave').textContent=(sv<0?'-':'')+money(Math.abs(sv));
+  $('note').textContent=(s1>11&&s1<19?'12 or more summer credits bill flat at $7,833, so 12 costs more than 11. ':'')+(L>=18?'A load of 18+ credits leaves little room for GPA. ':'')+(s1+s2>0&&p.n>=6?'No semester is saved at this load. ':'');
+}
+['rem','s1','s2','L'].forEach(id=>$(id).addEventListener('input',calc));calc();
+</script>
+</body>
+</html>
